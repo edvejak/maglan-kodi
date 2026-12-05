@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.maglan" name="МАГЛАН Видеонаблюдение (демо)" version="1.3.1" provider-name="maglan-demo">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="main.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="ru_RU">Демо-камеры облачного видеонаблюдения МАГЛАН</summary>
+    <summary lang="en_GB">MAGLAN cloud video surveillance demo cameras</summary>
+    <description lang="ru_RU">Просмотр камер демо-режима rec.maglan.ru (Магадан). 8 страниц по 3 камеры. Авторизация не требуется.</description>
+    <description lang="en_GB">Watch the rec.maglan.ru demo cameras (8 pages, 3 cameras each). No login required.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <assets>
+      <icon>icon.png</icon>
+    </assets>
+  </extension>
+</addon>

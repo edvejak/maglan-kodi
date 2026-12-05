@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en_GB\n"
+
+msgctxt "#30000"
+msgid "General"
+msgstr ""
+
+msgctxt "#30001"
+msgid "Site address"
+msgstr ""
+
+msgctxt "#30002"
+msgid "Demo link (empty = auto-detect the Demo button)"
+msgstr ""
+
+msgctxt "#30003"
+msgid "Number of pages"
+msgstr ""
+
+msgctxt "#30004"
+msgid "Page URL parameter"
+msgstr ""
+
+msgctxt "#30005"
+msgid "Debug log"
+msgstr ""
+
+msgctxt "#30010"
+msgid "Page"
+msgstr ""
+
+msgctxt "#30011"
+msgid "Could not open demo mode"
+msgstr ""
+
+msgctxt "#30012"
+msgid "Stream URL not found"
+msgstr ""
+
+msgctxt "#30013"
+msgid "No cameras on this page"
+msgstr ""
+
+msgctxt "#30006"
+msgid "Stream format"
+msgstr ""
+
+msgctxt "#30007"
+msgid "FLV (as on the site)"
+msgstr ""
+
+msgctxt "#30008"
+msgid "HLS (m3u8)"
+msgstr ""
+
+msgctxt "#30009"
+msgid "Session cookie PHPSESSIDFPST (optional)"
+msgstr ""

@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru_RU\n"
+
+msgctxt "#30000"
+msgid "General"
+msgstr "Основные"
+
+msgctxt "#30001"
+msgid "Site address"
+msgstr "Адрес сайта"
+
+msgctxt "#30002"
+msgid "Demo link (empty = auto-detect the Demo button)"
+msgstr "Ссылка демо-режима (пусто = найти кнопку «Демо» автоматически)"
+
+msgctxt "#30003"
+msgid "Number of pages"
+msgstr "Количество страниц с камерами"
+
+msgctxt "#30004"
+msgid "Page URL parameter"
+msgstr "Имя параметра страницы в URL"
+
+msgctxt "#30005"
+msgid "Debug log"
+msgstr "Подробный журнал (debug)"
+
+msgctxt "#30010"
+msgid "Page"
+msgstr "Страница"
+
+msgctxt "#30011"
+msgid "Could not open demo mode"
+msgstr "Не удалось войти в демо-режим"
+
+msgctxt "#30012"
+msgid "Stream URL not found"
+msgstr "Не найден адрес потока"
+
+msgctxt "#30013"
+msgid "No cameras on this page"
+msgstr "На странице нет камер"
+
+msgctxt "#30006"
+msgid "Stream format"
+msgstr "Формат потока"
+
+msgctxt "#30007"
+msgid "FLV (как на сайте)"
+msgstr "FLV (как на сайте)"
+
+msgctxt "#30008"
+msgid "HLS (m3u8)"
+msgstr "HLS (m3u8)"
+
+msgctxt "#30009"
+msgid "Session cookie PHPSESSIDFPST (optional)"
+msgstr "Cookie сессии PHPSESSIDFPST (необязательно)"
